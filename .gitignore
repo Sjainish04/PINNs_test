@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Virtualenvs / package managers
+.venv/
+.python-version
+
+# Build/dist
+build/
+dist/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data + artifacts (not checked in)
+data/
+checkpoints/
+outputs/
+workspace/
+*.pt
+*.npz
+*.npy
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
